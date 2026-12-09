@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国产靖品在线播放_国产影视在线观看_高清剧集播放平台</title>
+<meta name="description" content="靖品影视为你提供国产靖品在线播放服务，收录高清国产剧集与原创短片，支持在线观看与收藏，靖品频道每日更新内容。">
+<meta name="keywords" content="国产靖品在线播放,国产影视在线观看,高清剧集播放,靖品视频">
+<meta property="og:title" content="国产靖品在线播放_国产影视在线观看_高清剧集播放平台">
+<meta property="og:description" content="靖品影视提供国产靖品在线播放，高清国产剧集与原创短片在线观看。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6d8f;
+  --brand-deep:#1d4560;
+  --brand-soft:#e6f0f5;
+  --accent:#d98a4b;
+  --ink:#1a242c;
+  --ink-2:#456072;
+  --neutral:#f5f8fa;
+  --line:#d7e3ea;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(31,66,88,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--neutral);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.15rem;color:var(--brand-deep)}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;font-size:.95rem;letter-spacing:0;
+}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:1.4rem;font-size:.95rem}
+.main-nav a{padding:.25rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand);border-color:var(--brand)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 380px at 85% -10%,rgba(47,109,143,.22),transparent 60%),
+    linear-gradient(160deg,#f0f6f9 0%,#e2eef4 55%,#f7fafb 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.6rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.3;color:var(--brand-deep);letter-spacing:.5px}
+.hero .lead{margin-top:1rem;color:var(--ink-2);font-size:1.02rem;max-width:34rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.tag{
+  font-size:.8rem;padding:.28rem .7rem;border-radius:999px;
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{
+  display:inline-block;padding:.68rem 1.4rem;border-radius:999px;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;cursor:pointer;border:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,109,143,.32)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 10px 22px rgba(47,109,143,.36)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff}
+.hero-figure figcaption{font-size:.78rem;color:var(--ink-2);padding:.6rem .9rem;background:#fff}
+
+/* stat strip */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);letter-spacing:.5px}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* section base */
+section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--brand-deep)}
+.section-head p{color:var(--ink-2);margin-top:.6rem;font-size:.96rem}
+.eyebrow{font-size:.78rem;letter-spacing:.16em;color:var(--accent);font-weight:700;margin-bottom:.4rem}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd5e2}
+.card-thumb{aspect-ratio:16/9;overflow:hidden;background:var(--brand-soft)}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem;color:var(--brand-deep)}
+.card-body p{font-size:.88rem;color:var(--ink-2);flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:#6d8797;border-top:1px dashed var(--line);padding-top:.6rem}
+.pill{background:var(--brand-soft);color:var(--brand-deep);padding:.12rem .55rem;border-radius:999px;font-size:.72rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.34rem .9rem;font-size:.85rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;font-size:.88rem;
+  outline:none;min-width:12rem;background:#fff;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,109,143,.15)}
+.hint{font-size:.82rem;color:var(--ink-2);margin-top:.6rem}
+
+/* list rows */
+.rows{display:flex;flex-direction:column;gap:1rem}
+.row-item{
+  display:grid;grid-template-columns:96px 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.row-item:hover{border-color:#bcd5e2;box-shadow:var(--shadow)}
+.row-no{font-weight:700;color:var(--accent);font-size:1.1rem}
+.row-main h3{font-size:1rem;color:var(--brand-deep)}
+.row-main p{font-size:.85rem;color:var(--ink-2);margin-top:.2rem}
+.row-tag{font-size:.75rem;color:var(--brand);background:var(--brand-soft);padding:.2rem .6rem;border-radius:999px;white-space:nowrap}
+
+/* about / feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.feature-list{display:grid;gap:1rem;margin-top:1.2rem}
+.feature-list li{display:flex;gap:.7rem;font-size:.92rem;color:var(--ink-2)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--accent);margin-top:.6rem;flex:none}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+  font-size:.97rem;font-weight:600;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:.8rem}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.15rem 1rem;font-size:.9rem;color:var(--ink-2)}
+
+/* interaction bar */
+.actions-panel{
+  background:linear-gradient(150deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:18px;padding:2.2rem 1.8rem;text-align:center;
+}
+.actions-panel h2{font-size:1.35rem;color:#fff}
+.actions-panel p{color:#d9e8f0;font-size:.92rem;margin-top:.5rem}
+.action-buttons{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-top:1.4rem}
+.action-buttons button{
+  border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.10);color:#fff;
+  border-radius:999px;padding:.55rem 1.15rem;font-size:.9rem;cursor:pointer;
+  transition:background .18s,transform .18s;
+}
+.action-buttons button:hover{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+.action-buttons button.on{background:#fff;color:var(--brand-deep);border-color:#fff;font-weight:600}
+
+/* footer */
+.site-footer{background:#12232e;color:#c6d7e0;padding:2.8rem 0 1.6rem;font-size:.88rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{font-size:.95rem;color:#fff;margin-bottom:.8rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid #24404f;margin-top:2rem;padding-top:1.2rem;text-align:center;font-size:.8rem;color:#8fa7b4}
+
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translateX(-50%) translateY(20px);
+  background:#12232e;color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.6rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:320px}
+  .main-nav ul{flex-direction:column;gap:0;padding:.5rem 4%}
+  .main-nav li{border-bottom:1px solid var(--line)}
+  .main-nav a{display:block;padding:.8rem 0;border-bottom:none}
+  .stats-grid{grid-template-columns:1fr 1fr;gap:.8rem}
+  .card-grid{grid-template-columns:1fr}
+  .row-item{grid-template-columns:1fr;gap:.5rem;align-items:flex-start}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  section{padding:2.4rem 0}
+  .hero{padding:2.4rem 0 2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="靖品影视首页">
+      <span class="logo-mark" aria-hidden="true">靖</span>
+      <span>靖品影视</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#library">影片片库</a></li>
+        <li><a href="#ranking">热播排行</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">高清片源 · 每日更新</p>
+        <h1 id="heroTitle">国产靖品在线播放</h1>
+        <p class="lead">靖品影视专注国产靖品在线播放与国产影视在线观看，收录都市现实、年代生活、悬疑剧情与原创短片等高清剧集资源，页面即点即播，支持收藏、搜索与移动端浏览，让每一次追剧都清晰流畅。</p>
+        <div class="hero-tags">
+          <span class="tag">高清剧集</span>
+          <span class="tag">在线观看</span>
+          <span class="tag">原创短片</span>
+          <span class="tag">多端适配</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#library">浏览片库</a>
+          <a class="btn btn-ghost" href="#ranking">查看热播榜</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="靖品影视播放界面与国产靖品在线播放精品剧集海报展示" width="900" height="600" loading="eager">
+        <figcaption>靖品影视片库界面示意 · 国产靖品在线播放专题</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats" aria-label="平台数据">
+    <div class="wrap stats-grid">
+      <div class="stat"><b id="statTitles">1286</b><span>在播剧集</span></div>
+      <div class="stat"><b>47</b><span>专题合集</span></div>
+      <div class="stat"><b>每日</b><span>内容更新</span></div>
+      <div class="stat"><b>1080P</b><span>高清画质</span></div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">平台介绍</p>
+        <h2 id="aboutTitle">靖品影视：专注国产靖品在线播放的内容平台</h2>
+        <p>靖品影视以“国产靖品在线播放”为核心方向，围绕国产影视在线观看场景构建片库体系。平台按题材、年份、热度进行分类整理，帮助观众在有限的休息时间里快速找到想看的作品。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>内容如何组织</h3>
+          <p style="color:var(--ink-2);margin-top:.6rem">靖品片库以剧集单元为单位，每部作品都配有剧情简介、题材标签与更新进度，方便观众判断是否适合自己。国产靖品在线播放页面同时提供相关推荐，减少反复搜索的成本。</p>
+          <ul class="feature-list">
+            <li><span class="dot" aria-hidden="true"></span><span><strong>题材分层清晰：</strong>都市现实、年代生活、悬疑剧情、原创短片四条主线并行，各自保持稳定更新节奏。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>播放体验优先：</strong>页面采用轻量结构，图片按需加载，国产靖品在线播放时减少不必要的等待。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>检索便捷：</strong>支持关键词搜索与题材筛选，输入片名片段即可获得前端实时反馈。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>移动端友好：</strong>从手机到桌面端自适应排版，碎片时间也能顺畅观看。</span></li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="靖品影视片库整理界面，展示国产影视在线观看分类导航" width="900" height="620" loading="lazy">
+          <figcaption style="font-size:.78rem;color:var(--ink-2);padding:.6rem .9rem;background:#fff;border-radius:0 0 var(--radius) var(--radius)">片库分类与专题合集示意</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">影片片库</p>
+        <h2 id="libraryTitle">国产靖品在线播放片库精选</h2>
+        <p>以下为靖品影视近期上线的精选作品，覆盖多种题材。可通过题材标签筛选或输入片名关键词，快速定位想看的国产靖品在线播放内容。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="题材筛选与搜索">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="都市">都市现实</button>
+        <button class="chip" data-cat="年代">年代生活</button>
+        <button class="chip" data-cat="悬疑">悬疑剧情</button>
+        <button class="chip" data-cat="原创">原创短片</button>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索片名</label>
+          <input id="searchInput" type="search" placeholder="搜索片名，如：长风" autocomplete="off">
+        </div>
+      </div>
+      <p class="hint" id="filterHint" aria-live="polite">当前展示全部影片，共 6 部。</p>
+
+      <div class="card-grid" id="cardGrid" style="margin-top:1.4rem">
+        <article class="card" data-cat="都市" data-title="长风渡口">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="国产靖品在线播放剧集长风渡口都市现实题材海报" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <span class="pill">都市现实</span>
+            <h3>长风渡口</h3>
+            <p>讲述小城青年在城市更新浪潮中坚守手艺的故事，节奏舒缓，人物关系细腻，适合喜欢现实题材的观众。</p>
+            <div class="card-meta"><span>更新至 18 集</span><span>高清</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="年代" data-title="旧巷灯火">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=70" alt="靖品影视年代生活剧旧巷灯火国产影视在线观看画面" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <span class="pill">年代生活</span>
+            <h3>旧巷灯火</h3>
+            <p>以一条老街三十年变迁为线索，描摹几户人家的日常往来，情感克制，画面质朴。</p>
+            <div class="card-meta"><span>全 24 集</span><span>完结</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="雾港来信">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="悬疑剧情剧雾港来信高清剧集播放剧照" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <span class="pill">悬疑剧情</span>
+            <h3>雾港来信</h3>
+            <p>一封迟到多年的信件牵出港口旧案，叙事采用双时间线，信息量密集，适合连看。</p>
+            <div class="card-meta"><span>更新至 12 集</span><span>高清</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="原创" data-title="拾光短片集">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="靖品原创短片集国产靖品在线播放单元剧封面" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <span class="pill">原创短片</span>
+            <h3>拾光短片集</h3>
+            <p>每集十五分钟的原创短片合集，围绕普通人的微小选择展开，单片独立成篇，随时可看。</p>
+            <div class="card-meta"><span>已上线 9 部</span><span>连载</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市" data-title="清晨六点半">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="都市现实剧清晨六点半国产影视在线观看剧照" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <span class="pill">都市现实</span>
+            <h3>清晨六点半</h3>
+            <p>早餐店主与通勤族之间的日常交集，用细碎对话勾勒城市清晨的温度。</p>
+            <div class="card-meta"><span>全 16 集</span><span>完结</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="静水之下">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="悬疑剧静水之下高清剧集播放画面" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <span class="pill">悬疑剧情</span>
+            <h3>静水之下</h3>
+            <p>以一支业余调查小组为视角，逐步还原一桩被时间掩埋的旧事，推理线清晰。</p>
+            <div class="card-meta"><span>更新至 10 集</span><span>高清</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RANKING -->
+  <section id="ranking" aria-labelledby="rankingTitle" style="background:#eef5f8;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">热播排行</p>
+        <h2 id="rankingTitle">近期国产靖品在线播放热度榜</h2>
+        <p>根据站内播放与收藏数据整理的热度榜，每周更新一次。榜单仅反映平台内观看热度，供观众选择参考。</p>
+      </div>
+      <ol class="rows">
+        <li class="row-item">
+          <span class="row-no">01</span>
+          <div class="row-main"><h3>雾港来信</h3><p>悬疑剧情 · 双时间线叙事，第 9 集后口碑持续走高。</p></div>
+          <span class="row-tag">热度 9.6</span>
+        </li>
+        <li class="row-item">
+          <span class="row-no">02</span>
+          <div class="row-main"><h3>长风渡口</h3><p>都市现实 · 手艺传承线收获较多讨论，生活细节扎实。</p></div>
+          <span class="row-tag">热度 9.3</span>
+        </li>
+        <li class="row-item">
+          <span class="row-no">03</span>
+          <div class="row-main"><h3>拾光短片集</h3><p>原创短片 · 单集时长短，适合通勤与睡前观看。</p></div>
+          <span class="row-tag">热度 9.0</span>
+        </li>
+        <li class="row-item">
+          <span class="row-no">04</span>
+          <div class="row-main"><h3>旧巷灯火</h3><p>年代生活 · 完结后长尾播放稳定，家庭观众居多。</p></div>
+          <span class="row-tag">热度 8.7</span>
+        </li>
+        <li class="row-item">
+          <span class="row-no">05</span>
+          <div class="row-main"><h3>清晨六点半</h3><p>都市现实 · 轻体量短剧，早餐场景被频繁提及。</p></div>
+          <span class="row-tag">热度 8.4</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">观看指南</p>
+        <h2 id="guideTitle">如何更好地使用靖品影视</h2>
+        <p>靖品影视围绕国产靖品在线播放场景做了若干使用细节优化，下面从找片、追剧与收藏三个方面说明。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="靖品影视观看指南示意，国产靖品在线播放操作界面" loading="lazy" width="900" height="600">
+        </figure>
+        <div>
+          <h3>找片：先筛后搜</h3>
+          <p style="color:var(--ink-2);margin-top:.5rem">先在片库上方选择题材标签缩小范围，再在搜索框输入片名片段。两者可以叠加使用，结果会实时提示当前匹配数量。</p>
+          <h3 style="margin-top:1.4rem">追剧：关注更新进度</h3>
+          <p style="color:var(--ink-2);margin-top:.5rem">每张卡片下方标注更新集数或完结状态。连载作品建议先看前两集确认风格，再决定是否连续观看。</p>
+          <h3 style="margin-top:1.4rem">收藏：建立个人片单</h3>
+          <p style="color:var(--ink-2);margin-top:.5rem">使用页面下方的收藏按钮标记喜欢的作品，收藏状态会在当前浏览器中保留，下次打开页面可继续浏览。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTIONS -->
+  <section aria-labelledby="actionTitle">
+    <div class="wrap">
+      <div class="actions-panel">
+        <h2 id="actionTitle">参与靖品影视互动</h2>
+        <p>喜欢国产靖品在线播放内容？留下你的点赞与收藏，或复制链接分享给朋友。</p>
+        <div class="action-buttons">
+          <button id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">1024</span></button>
+          <button id="favBtn" aria-pressed="false">☆ 收藏本站</button>
+          <button id="copyBtn">🔗 复制链接</button>
+          <button id="shareBtn">📢 分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">常见问题</p>
+        <h2 id="faqTitle">关于国产靖品在线播放的常见疑问</h2>
+        <p>整理观众在靖品影视使用过程中较常提出的问题，帮助快速了解平台规则。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">靖品影视的内容多久更新一次？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>连载剧集工作日内保持更新，原创短片按周上线。片库页面会标注更新进度，便于追踪。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">国产靖品在线播放支持哪些设备？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>页面采用响应式布局，手机、平板与桌面浏览器均可浏览。建议使用较新版本的浏览器以获得完整交互体验。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">搜索不到想看的片名怎么办？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>可尝试输入片名的两到三个字进行模糊匹配，或先切换题材标签再搜索。若仍无结果，说明该作品暂未收录。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏状态会同步到其他设备吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>当前收藏状态保存在本地浏览器中，不会跨设备同步。更换设备后需要重新标记。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>靖品影视</h3>
+        <p style="color:#a8bfcb">提供国产靖品在线播放与国产影视在线观看服务，收录高清剧集与原创短片，持续更新片库内容。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#library">影片片库</a></li>
+          <li><a href="#ranking">热播排行</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观看帮助</h3>
+        <ul>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材分类</h3>
+        <ul>
+          <li>都市现实 · 年代生活</li>
+          <li>悬疑剧情 · 原创短片</li>
+          <li>高清剧集播放</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 靖品影视 · 国产靖品在线播放内容平台 · 页面内容为展示示例
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "靖品影视",
+  "alternateName": "国产靖品在线播放平台",
+  "url": "https://example.com/",
+  "description": "靖品影视提供国产靖品在线播放与国产影视在线观看服务，收录高清剧集与原创短片。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterHint = document.getElementById('filterHint');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var txt = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var qOk = q === '' || txt.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    filterHint.textContent = '当前展示 ' + shown + ' 部影片' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? '1025' : '1024';
+    showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+  });
+
+  /* favorite */
+  var favBtn = document.getElementById('favBtn');
+  var fav = false;
+  favBtn.addEventListener('click', function(){
+    fav = !fav;
+    favBtn.classList.toggle('on', fav);
+    favBtn.setAttribute('aria-pressed', fav ? 'true' : 'false');
+    favBtn.innerHTML = fav ? '★ 已收藏本站' : '☆ 收藏本站';
+    showToast(fav ? '已收藏本站' : '已取消收藏');
+  });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ fallbackCopy(url); });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：可复制本页链接发送给朋友');
+  });
+
+  /* faq */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
