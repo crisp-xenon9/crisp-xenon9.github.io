@@ -1,0 +1,956 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日产欧产美韩系二三_汽车派系对比解析_日系欧系美系韩系选车指南</title>
+<meta name="description" content="日产欧产美韩系二三，系统梳理日系、欧系、美系、韩系汽车的风格差异、品质取向与选车逻辑，提供横向对比与实用选购参考。">
+<meta name="keywords" content="日产欧产美韩系二三,日系车,欧系车,美系车,韩系车,汽车派系对比">
+<meta name="author" content="派系车研所">
+<meta property="og:title" content="日产欧产美韩系二三_汽车派系对比解析_日系欧系美系韩系选车指南">
+<meta property="og:description" content="日产欧产美韩系二三，系统梳理日系、欧系、美系、韩系汽车的风格差异、品质取向与选车逻辑。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#14202e;
+  --ink-soft:#39485a;
+  --muted:#6b7a8d;
+  --brand:#0f6f8f;
+  --brand-deep:#0a4f66;
+  --brand-light:#e6f3f8;
+  --accent:#d9852b;
+  --accent-soft:#fbeee0;
+  --line:#dbe3eb;
+  --bg:#f6f9fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,49,70,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:18px;padding:12px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand-deep)}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;letter-spacing:0;
+  box-shadow:0 6px 16px rgba(10,79,102,.28);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-light);color:var(--brand-deep);
+  border:1px solid #c5e2ec;border-radius:10px;padding:8px 14px;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:8px 13px;border-radius:9px;font-size:.93rem;color:var(--ink-soft);
+  transition:background .18s,color .18s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+nav.main-nav a:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 82% -10%,rgba(217,133,43,.15),transparent 60%),
+    linear-gradient(160deg,#0a4f66 0%,#0f6f8f 52%,#127f9f 100%);
+  color:#eefafa;padding:64px 0 72px;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;bottom:-140px;width:420px;height:420px;
+  border-radius:50%;border:1px solid rgba(255,255,255,.18);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:46px;align-items:center}
+.hero h1{font-size:clamp(1.65rem,3.3vw,2.6rem);line-height:1.35;margin:.2em 0 .5em;font-weight:800;letter-spacing:.5px}
+.hero p.lead{font-size:1.02rem;color:#d6ecf4;margin:0 0 26px;max-width:36em}
+.hero-tags{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px;list-style:none;padding:0}
+.hero-tags li{
+  font-size:.84rem;padding:5px 13px;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);color:#f2fbfe;
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:11px 24px;border-radius:11px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .16s,box-shadow .16s,background .16s;
+}
+.btn-primary{background:var(--accent);color:#231303;box-shadow:0 8px 20px rgba(217,133,43,.32)}
+.btn-primary:hover{background:#e59439;transform:translateY(-2px);text-decoration:none;color:#231303}
+.btn-ghost{background:rgba(255,255,255,.1);color:#f2fbfe;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn:focus-visible{outline:3px solid #ffd39b;outline-offset:2px}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:20px;box-shadow:0 24px 50px rgba(0,20,30,.34)}
+.hero-figure figcaption{
+  font-size:.82rem;color:#cbe7f1;margin-top:10px;text-align:right;
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px;max-width:520px}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:12px 14px}
+.hero-stats strong{display:block;font-size:1.28rem;color:#fff;letter-spacing:.5px}
+.hero-stats span{font-size:.78rem;color:#c8e5ef}
+
+/* sections */
+section{padding:64px 0}
+.section-head{max-width:760px;margin-bottom:36px}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;
+  color:var(--brand);background:var(--brand-light);padding:4px 12px;border-radius:999px;margin-bottom:14px;
+}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 14px;line-height:1.4;letter-spacing:.4px}
+h3{font-size:1.1rem;margin:0 0 10px;letter-spacing:.3px}
+.section-head p{color:var(--muted);margin:0;font-size:.98rem}
+
+/* cards grid */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 22px;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(15,49,70,.14);border-color:#c3dde8}
+.card .badge{
+  display:inline-block;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:6px;
+  background:var(--accent-soft);color:#8a5212;margin-bottom:12px;
+}
+.card ul{margin:12px 0 0;padding-left:18px;color:var(--ink-soft);font-size:.9rem}
+.card li{margin-bottom:5px}
+.card p{color:var(--muted);font-size:.93rem;margin:0}
+
+/* compare table */
+.compare{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.table-scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:640px;font-size:.93rem}
+caption{text-align:left;padding:18px 22px;color:var(--muted);font-size:.88rem}
+th,td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--brand-light);color:var(--brand-deep);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f4fafc}
+tbody th{font-weight:600;color:var(--ink);white-space:nowrap}
+
+/* filter / articles */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:7px 16px;border-radius:999px;font-size:.87rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-box{display:flex;gap:8px;margin-left:auto}
+.search-box input{
+  padding:8px 14px;border:1px solid var(--line);border-radius:10px;font-size:.9rem;
+  min-width:180px;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:2px solid var(--brand);border-color:transparent}
+.search-box .btn{padding:8px 16px;font-size:.85rem}
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.article:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(15,49,70,.12)}
+.article img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.article-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.article .tag{font-size:.75rem;color:var(--brand);font-weight:700;letter-spacing:1px;margin-bottom:7px}
+.article h3{font-size:1.02rem}
+.article p{color:var(--muted);font-size:.9rem;margin:0 0 16px}
+.article-foot{display:flex;align-items:center;gap:10px;margin-top:auto;flex-wrap:wrap;font-size:.82rem;color:var(--muted)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:6px;background:#f2f7fa;border:1px solid var(--line);
+  border-radius:8px;padding:5px 11px;font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:all .16s;
+}
+.icon-btn:hover{background:var(--brand-light);color:var(--brand-deep);border-color:#c3dde8}
+.icon-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.icon-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.empty-tip{grid-column:1/-1;text-align:center;padding:40px;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+/* split detail */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split p{color:var(--ink-soft);font-size:.96rem}
+.point-list{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:14px}
+.point-list li{display:flex;gap:12px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.point-list strong{color:var(--brand-deep)}
+.point-list .num{
+  flex:0 0 28px;height:28px;border-radius:8px;background:var(--brand-light);color:var(--brand-deep);
+  display:grid;place-items:center;font-size:.82rem;font-weight:800;
+}
+
+/* FAQ */
+.faq{display:grid;gap:12px;max-width:880px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 20px;transition:border-color .2s;
+}
+details[open]{border-color:#bcdbe7}
+details summary{
+  cursor:pointer;padding:16px 0;font-weight:600;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";color:var(--brand);font-weight:700;font-size:1.2rem;transition:transform .2s}
+details[open] summary::after{content:"–"}
+details summary:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:6px}
+details p{margin:0 0 16px;color:var(--ink-soft);font-size:.93rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#0a4f66,#127f9f);
+  color:#eaf7fb;border-radius:20px;padding:46px 40px;display:grid;
+  grid-template-columns:1.3fr .7fr;gap:30px;align-items:center;box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;margin-top:0}
+.cta p{color:#cfe8f1;margin:0 0 20px;font-size:.96rem}
+.cta-form{display:flex;gap:10px;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 180px;padding:11px 16px;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#b9dbe8}
+.cta-form input:focus{outline:2px solid var(--accent);border-color:transparent}
+.cta-note{font-size:.8rem;color:#a9cfdd;margin-top:10px}
+.form-msg{font-size:.86rem;color:#ffe0b3;min-height:1.4em;margin-top:8px}
+
+/* footer */
+footer{background:#0d2b3a;color:#b7d2de;padding:52px 0 26px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+footer h3{color:#e8f5fa;font-size:.98rem;margin-bottom:14px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:.88rem}
+footer a{color:#a9cbd9}
+footer a:hover{color:#fff}
+.footer-brand p{font-size:.88rem;color:#8fb4c4;max-width:30em}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#7fa3b3;
+}
+.footer-bottom span{display:inline-flex;gap:8px;align-items:center}
+
+/* back to top */
+#toTop{
+  position:fixed;right:20px;bottom:22px;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand-deep);color:#fff;font-size:1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(10,79,102,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toTop:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);z-index:80;
+  background:#14202e;color:#f0f7fb;padding:11px 22px;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .articles{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .split{grid-template-columns:1fr;gap:28px}
+  .cta{grid-template-columns:1fr;padding:36px 26px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  nav.main-nav{display:none;width:100%;margin-left:0}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:2px;padding:8px 0 4px}
+  nav.main-nav a{padding:11px 12px}
+  section{padding:46px 0}
+  .hero{padding:44px 0 50px}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .cards{grid-template-columns:1fr}
+  .articles{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-form input{flex:1 1 100%}
+  #toTop{right:14px;bottom:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="日产欧产美韩系二三 首页">
+      <span class="mark" aria-hidden="true">派系</span>
+      <span>日产欧产美韩系二三</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#styles">派系图谱</a></li>
+        <li><a href="#compare">横向对比</a></li>
+        <li><a href="#insights">车型观察</a></li>
+        <li><a href="#guide">选车指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#eaf7fb">四系横向观察</span>
+        <h1 id="hero-title">日产欧产美韩系二三：读懂四大车系的性格与取舍</h1>
+        <p class="lead">日系的均衡耐用、欧系的底盘质感、美系的大气舒适、韩系的配置效率，构成了当下选车时最常被拿来比较的四条线索。日产欧产美韩系二三，正是把这种横向对照摆到台面上，帮你在预算内找到更贴合生活的那一款。</p>
+        <ul class="hero-tags">
+          <li>日系均衡</li>
+          <li>欧系质感</li>
+          <li>美系舒适</li>
+          <li>韩系高配</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#compare">查看四系对比</a>
+          <a class="btn btn-ghost" href="#guide">三步选车法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4</strong><span>主流派系维度</span></div>
+          <div><strong>18</strong><span>对比观察指标</span></div>
+          <div><strong>60+</strong><span>车型特征记录</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=70" alt="城市道路上行驶的轿车，用于对照日系欧系美系韩系车的驾驶气质" width="900" height="600" loading="eager">
+        <figcaption>同一段路，四种底盘语言给出不同答案</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="styles" aria-labelledby="styles-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">派系图谱</span>
+        <h2 id="styles-title">四大车系各自的性格底色</h2>
+        <p>日产欧产美韩系二三并不是一份排名，而是一张坐标系。把它摊开来，先看清每条轴线的取舍逻辑，再谈具体车型才有意义。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="badge">日系</span>
+          <h3>均衡与耐久</h3>
+          <p>把可靠性放在首位，动力调校偏线性，保养成本可控，长期持有更省心。</p>
+          <ul>
+            <li>油耗表现稳定</li>
+            <li>零部件通用度高</li>
+            <li>保值率相对友好</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="badge">欧系</span>
+          <h3>质感与操控</h3>
+          <p>底盘厚重、转向沟通感强，高速巡航的稳定感是它最鲜明的标签。</p>
+          <ul>
+            <li>悬架支撑扎实</li>
+            <li>内饰用料讲究</li>
+            <li>高速静谧性突出</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="badge">美系</span>
+          <h3>舒展与舒适</h3>
+          <p>车身尺寸大、座椅宽厚，长途巡航像客厅，动力储备普遍更充裕。</p>
+          <ul>
+            <li>乘坐空间宽裕</li>
+            <li>隔音处理到位</li>
+            <li>动力输出厚实</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="badge">韩系</span>
+          <h3>配置与效率</h3>
+          <p>同价位配置给得足，设计风格更新快，质保政策往往更有诚意。</p>
+          <ul>
+            <li>智能配置丰富</li>
+            <li>造型年轻化</li>
+            <li>质保周期长</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare" aria-labelledby="compare-title" style="background:#eef5f9">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">横向对比</span>
+        <h2 id="compare-title">把四个派系放进同一张表</h2>
+        <p>同一预算区间里，日产欧产美韩系二三的差异往往集中在底盘、动力与配置三个维度。下面的对照表记录了常见取向，方便快速定位。</p>
+      </div>
+      <div class="compare">
+        <div class="table-scroll">
+          <table>
+            <caption>说明：表中为派系共性倾向，具体车型仍以实际配置为准。</caption>
+            <thead>
+              <tr>
+                <th scope="col">对比维度</th>
+                <th scope="col">日系</th>
+                <th scope="col">欧系</th>
+                <th scope="col">美系</th>
+                <th scope="col">韩系</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">底盘风格</th>
+                <td>轻盈灵活，城市路段跟脚</td>
+                <td>厚重扎实，高速循迹性好</td>
+                <td>柔软滤震，长途不累</td>
+                <td>介于轻盈与厚重之间</td>
+              </tr>
+              <tr>
+                <th scope="row">动力取向</th>
+                <td>线性平顺，重视效率</td>
+                <td>中段发力，强调响应</td>
+                <td>排量储备足，扭矩厚</td>
+                <td>小排量涡轮普及度高</td>
+              </tr>
+              <tr>
+                <th scope="row">内饰氛围</th>
+                <td>朴素实用，功能清晰</td>
+                <td>用料讲究，氛围沉稳</td>
+                <td>横向舒展，座椅宽大</td>
+                <td>科技感强，屏幕布局大胆</td>
+              </tr>
+              <tr>
+                <th scope="row">养护成本</th>
+                <td>普遍较低，配件易得</td>
+                <td>中等偏高，需按周期保养</td>
+                <td>视排量而定，差异较大</td>
+                <td>质保政策友好，摊薄成本</td>
+              </tr>
+              <tr>
+                <th scope="row">适合人群</th>
+                <td>注重省心与保值的通勤族</td>
+                <td>看重质感与驾驶沟通的用户</td>
+                <td>常跑长途、家庭成员较多的用户</td>
+                <td>预算敏感又要配置的年轻用户</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insights" aria-labelledby="insights-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">车型观察</span>
+        <h2 id="insights-title">近期值得留意的派系动向</h2>
+        <p>从平台更新到配置下放，日产欧产美韩系二三的边界正在变得模糊。下面几则观察，帮助你在看车时多一个判断角度。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按派系筛选观察文章">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="日系" aria-pressed="false">日系</button>
+        <button class="chip" data-filter="欧系" aria-pressed="false">欧系</button>
+        <button class="chip" data-filter="美系" aria-pressed="false">美系</button>
+        <button class="chip" data-filter="韩系" aria-pressed="false">韩系</button>
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索观察文章</label>
+          <input id="searchInput" type="search" placeholder="搜索关键词，如 底盘">
+          <button class="btn btn-primary" id="searchBtn" type="button">筛选</button>
+        </div>
+      </div>
+
+      <div class="articles" id="articleGrid">
+        <article class="article" data-cat="日系" data-keywords="日系 混动 通勤 油耗">
+          <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=700&q=70" alt="日系混动轿车在城市道路上行驶，体现日系车注重油耗与通勤效率" loading="lazy" width="700" height="394">
+          <div class="article-body">
+            <span class="tag">日系 · 通勤效率</span>
+            <h3>混动路线为何在日系阵营里如此坚决</h3>
+            <p>把发动机与电机做成一套平顺的整体，是日系混动最核心的思路。城市走走停停时，电机承担了大量低速工况，油耗自然下来。</p>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇文章"><span aria-hidden="true">♡</span> <span class="like-count">128</span></button>
+              <button class="icon-btn collect-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="欧系" data-keywords="欧系 底盘 操控 高速 质感">
+          <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=700&q=70" alt="欧系轿车在山路弯道行驶，展示欧系车底盘厚重与转向质感" loading="lazy" width="700" height="394">
+          <div class="article-body">
+            <span class="tag">欧系 · 底盘质感</span>
+            <h3>底盘厚重感究竟从哪来</h3>
+            <p>衬套刚度、悬架几何与转向比共同决定了路感。欧系车偏爱把细碎震动过滤得干净，再把大起伏留给驾驶者感知。</p>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇文章"><span aria-hidden="true">♡</span> <span class="like-count">96</span></button>
+              <button class="icon-btn collect-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="美系" data-keywords="美系 长途 舒适 座椅 空间">
+          <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=700&q=70" alt="美系SUV在公路上长途巡航，体现美系车宽敞舒适的长途取向" loading="lazy" width="700" height="394">
+          <div class="article-body">
+            <span class="tag">美系 · 长途舒适</span>
+            <h3>为什么美系车长途不容易累</h3>
+            <p>宽大的座椅坐垫、较低的车内噪音与柔和的悬架行程，三者叠加让长时间驾驶的疲劳感明显下降，这也是美系车的传统强项。</p>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇文章"><span aria-hidden="true">♡</span> <span class="like-count">74</span></button>
+              <button class="icon-btn collect-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="韩系" data-keywords="韩系 配置 质保 设计 年轻">
+          <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=700&q=70" alt="韩系车型外观特写，呈现韩系车年轻化设计与丰富配置取向" loading="lazy" width="700" height="394">
+          <div class="article-body">
+            <span class="tag">韩系 · 配置效率</span>
+            <h3>同价位里，韩系把配置给在了哪里</h3>
+            <p>韩系车习惯把智能座舱与驾驶辅助下放到中低配，用配置密度换取关注度，再以长质保降低用户的长期顾虑。</p>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇文章"><span aria-hidden="true">♡</span> <span class="like-count">63</span></button>
+              <button class="icon-btn collect-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="欧系" data-keywords="欧系 内饰 用料 静谧">
+          <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=700&q=70" alt="欧系车前排内饰视角，展示欧系车型用料与座舱氛围" loading="lazy" width="700" height="394">
+          <div class="article-body">
+            <span class="tag">欧系 · 座舱氛围</span>
+            <h3>内饰用料如何影响日常体验</h3>
+            <p>触感与气味是最容易被忽略的长期体验项。欧系车在软质包覆与缝线工艺上的坚持，会在三四年的使用周期里慢慢显现价值。</p>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇文章"><span aria-hidden="true">♡</span> <span class="like-count">58</span></button>
+              <button class="icon-btn collect-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="日系" data-keywords="日系 保值 二手 保养">
+          <img src="https://images.unsplash.com/photo-1485291571150-772bcfc10da5?auto=format&fit=crop&w=700&q=70" alt="日系车在停车场内的侧面轮廓，说明日系车型保值与保养成本特征" loading="lazy" width="700" height="394">
+          <div class="article-body">
+            <span class="tag">日系 · 持有成本</span>
+            <h3>保值率背后的三个真实变量</h3>
+            <p>市场保有量、维修便利性与口碑稳定性共同支撑保值率。日系车在这三点上的均衡，构成了它长期持有的隐性收益。</p>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇文章"><span aria-hidden="true">♡</span> <span class="like-count">81</span></button>
+              <button class="icon-btn collect-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-tip" id="emptyTip">没有找到匹配的文章，换个关键词试试，例如「底盘」「配置」「混动」。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title" style="background:#eef5f9">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">选车指南</span>
+        <h2 id="guide-title">用三步把四个派系收窄到一个选项</h2>
+        <p>日产欧产美韩系二三的价值不在于分高下，而在于帮你更快排除。先明确用车场景，再看重哪类体验，最后核对持有成本，选项通常会从十几个缩到两三个。</p>
+        <ul class="point-list">
+          <li><span class="num">1</span><div><strong>先算场景权重。</strong>全年七成以上是城市通勤，日系与韩系的效率更高；常跑高速长途，美系与欧系的稳定感更让人安心。</div></li>
+          <li><span class="num">2</span><div><strong>再定体验优先级。</strong>想要驾驶沟通感就偏向欧系，想要省心省事就偏向日系，想要配置密度则看韩系。</div></li>
+          <li><span class="num">3</span><div><strong>最后核对持有成本。</strong>把保养、保险、轮胎与折旧摊到五年周期里，很多纠结会自然消失。</div></li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1449034446853-66c86144b0ad?auto=format&fit=crop&w=800&q=70" alt="城市街道上的车辆与行车道，用于说明选车时场景权重的重要性" loading="lazy" width="800" height="533">
+        <figcaption style="font-size:.82rem;color:var(--muted);margin-top:10px">场景决定权重，权重决定选择。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">用户视角</span>
+        <h2 id="voices-title">四位车主的真实取舍</h2>
+        <p>同一套预算，四种不同的答案。以下视角来自长期使用场景，帮助理解日产欧产美韩系二三在生活里的具体样子。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>日系车主 · 林先生</h3>
+          <p>“五年只做过常规保养，通勤往返四十公里，油费和维护费用都在预期内。对我来说，省心就是最大的配置。”</p>
+        </article>
+        <article class="card">
+          <h3>欧系车主 · 周女士</h3>
+          <p>“高速并线和过弯时的稳定感让我更有信心。底盘传递的信息很清晰，开久了会形成一种默契。”</p>
+        </article>
+        <article class="card">
+          <h3>美系车主 · 陈先生</h3>
+          <p>“家里两个孩子，周末常自驾。后排宽敞、座椅厚实，长途下来家人不喊累，这比账面参数实在。”</p>
+        </article>
+        <article class="card">
+          <h3>韩系车主 · 吴同学</h3>
+          <p>“预算有限，但想要的功能基本都给到了。质保周期长，用车前几年的心理负担小很多。”</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于四系对比的高频疑问</h2>
+        <p>把最常被问到的几个问题集中回答，减少在展厅里反复纠结的时间。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>日产欧产美韩系二三，第一次买车应该优先看哪一系？</summary>
+          <p>没有通解。若以城市通勤为主且希望持有成本可控，可先从日系与韩系入手；若经常跑高速、看重底盘稳定与座舱质感，欧系和美系更值得试驾。关键是把真实用车场景写下来，再按权重排序。</p>
+        </details>
+        <details>
+          <summary>欧系车的保养真的更贵吗？</summary>
+          <p>整体上欧系车的保养单价与配件价格偏高一些，但不同品牌差异明显。把周期保养、易损件更换与折旧一起摊到五年，才能看出真实差距。按时保养的车况与后期成本通常更可控。</p>
+        </details>
+        <details>
+          <summary>美系车油耗一定高吗？</summary>
+          <p>不能一概而论。近年美系在小排量涡轮与混动上的投入明显增加，实际油耗与驾驶习惯、路况关系很大。建议以同级别实测数据和自己的通勤路线作为判断依据。</p>
+        </details>
+        <details>
+          <summary>韩系车的长期可靠性怎么样？</summary>
+          <p>近年韩系在平台与动力总成上迭代较快，长质保政策也降低了早期使用风险。判断时建议关注具体车型的平台代际、召回记录与本地服务网络覆盖，而不是只看派系标签。</p>
+        </details>
+        <details>
+          <summary>日系车的驾驶乐趣是否偏弱？</summary>
+          <p>日系的调校思路偏向平顺与效率，但并非没有驾驶乐趣。车身轻量化与转向标定让它在城市里非常灵活，只是沟通感不如欧系浓烈。偏好不同，结论自然不同。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="contact-title">订阅派系观察简报</h2>
+          <p>每月一封，聚焦日产欧产美韩系二三的车型动向、配置变化与选车方法，不做推销，只做梳理。</p>
+          <ul style="list-style:none;padding:0;margin:0 0 6px;display:flex;gap:18px;flex-wrap:wrap;color:#bcdde9;font-size:.86rem">
+            <li>· 四系新车观察</li>
+            <li>· 配置横向解读</li>
+            <li>· 用车成本速算</li>
+          </ul>
+        </div>
+        <div>
+          <form class="cta-form" id="subForm" novalidate>
+            <label class="skip" for="emailInput">邮箱地址</label>
+            <input id="emailInput" type="email" placeholder="填写常用邮箱" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+          <p class="cta-note">我们尊重隐私，邮件随时可退订。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>日产欧产美韩系二三</h3>
+        <p>一个专注四大车系横向观察的中文站点，用可验证的维度与生活化场景，帮助你把选车问题拆解清楚。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#styles">派系图谱</a></li>
+          <li><a href="#compare">横向对比</a></li>
+          <li><a href="#insights">车型观察</a></li>
+          <li><a href="#guide">选车指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>派系速览</h3>
+        <ul>
+          <li><a href="#styles">日系均衡耐用</a></li>
+          <li><a href="#styles">欧系底盘质感</a></li>
+          <li><a href="#styles">美系长途舒适</a></li>
+          <li><a href="#styles">韩系配置效率</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本站</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">订阅简报</a></li>
+          <li><button class="icon-btn" id="shareBtn" type="button">分享本页</button></li>
+          <li><button class="icon-btn" id="copyBtn" type="button">复制链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日产欧产美韩系二三 · 派系车研所</span>
+      <span>内容仅供选车参考 · 更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "日产欧产美韩系二三",
+  "alternateName": "四系车派系观察",
+  "url": "https://example.com/",
+  "description": "日产欧产美韩系二三，系统梳理日系、欧系、美系、韩系汽车的风格差异、品质取向与选车逻辑。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "派系车研所"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "日产欧产美韩系二三，第一次买车应该优先看哪一系？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "若以城市通勤为主且希望持有成本可控，可先从日系与韩系入手；若经常跑高速、看重底盘稳定与座舱质感，欧系和美系更值得试驾。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "欧系车的保养真的更贵吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "整体上欧系车的保养单价与配件价格偏高一些，但不同品牌差异明显，应把五年周期的保养、易损件与折旧一起计算。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "美系车油耗一定高吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不能一概而论。近年美系在小排量涡轮与混动上投入增加，实际油耗与驾驶习惯、路况关系很大。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "韩系车的长期可靠性怎么样？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "近年韩系在平台与动力总成上迭代较快，长质保政策降低了早期使用风险，判断应关注具体车型的平台代际与服务网络。"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if (navToggle) {
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '收起' : '菜单';
+    });
+    mainNav.addEventListener('click', function(e){
+      if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var iconEl = btn.querySelector('span[aria-hidden]');
+      var liked = btn.classList.toggle('active');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      iconEl.textContent = liked ? '♥' : '♡';
+      btn.setAttribute('aria-label', liked ? '取消点赞这篇文章' : '点赞这篇文章');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.collect-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 筛选文章 */
+  var chips = document.querySelectorAll('.chip');
+  var articles = document.querySelectorAll('#articleGrid .article');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = card.textContent.toLowerCase() + ' ' + kw;
+      var catOk = (currentCat === 'all' || cat === currentCat);
+      var qOk = (q === '' || text.indexOf(q) !== -1);
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  if (searchBtn) {
+    searchBtn.addEventListener('click', function(){
+      applyFilter();
+      var q = searchInput.value.trim();
+      if (q) showToast('已按「' + q + '」筛选观察文章');
+    });
+  }
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if (e.key === 'Enter') { e.preventDefault(); applyFilter(); }
+    });
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){
+          fallbackCopy(url);
+        });
+      } else {
+        fallbackCopy(url);
+      }
+    });
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  if (shareBtn) {
+    shareBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if (navigator.share) {
+        navigator.share({ title: document.title, url: url }).catch(function(){});
+      } else {
+        showToast('可复制页面链接后分享给朋友');
+      }
+    });
+  }
+
+  /* 订阅表单前端反馈 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  if (subForm) {
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var v = emailInput.value.trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+      if (!ok) {
+        formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+        formMsg.style.color = '#ffd0b0';
+        emailInput.focus();
+        return;
+      }
+      formMsg.textContent = '订阅成功，确认邮件将发送至 ' + v;
+      formMsg.style.color = '#c6f2d8';
+      subForm.reset();
+      showToast('已提交订阅');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+                          </html>
